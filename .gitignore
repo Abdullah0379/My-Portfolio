@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 node_modules/
 .env
 .vercel/
 npm-debug.log*
 data/
+=======
+node_modules/
+.env
+.vercel/
+npm-debug.log*
+data/
+>>>>>>> 6cb4c17128e9fe0a3328860b936938e43111e7c3

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "name": "professional-portfolio",
   "version": "2.0.0",
@@ -17,3 +18,24 @@
     "mongoose": "^8.19.1"
   }
 }
+=======
+{
+  "name": "professional-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Responsive developer portfolio with an Express and MongoDB contact API.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "mongoose": "^8.19.1"
+  }
+}
+>>>>>>> 6cb4c17128e9fe0a3328860b936938e43111e7c3
